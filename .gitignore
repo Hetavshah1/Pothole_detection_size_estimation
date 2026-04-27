@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Model weights
+*.pt
+*.pth
+
+# Dataset
+pothole.v1-pothole_train-valid.yolov8*/
+dataset/
+
+# Training outputs
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

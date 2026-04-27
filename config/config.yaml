@@ -1,0 +1,4 @@
+yolo_model: "config/best.pt"
+midas_model: "MiDaS_small"
+video_source: "https://www.youtube.com/watch?v=R2Vr3R_Dpj0"
+#video_source: "https://www.youtube.com/shorts/anw3GrHkpEk"
